@@ -4,7 +4,7 @@
 [extension]
 id = "video_editor"
 name = "Video editor"
-version = "0.2.1"
+version = "0.2.2"
 node = ">=0.6,<1"
 publisher = "jamescalam"
 summary = "How an agent edits video well: cut from a word-level transcript, one plan the model writes, pictures only at decisions, a check after every change. Plus Resolve and ElevenLabs setup."
